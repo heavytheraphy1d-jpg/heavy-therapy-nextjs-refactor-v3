@@ -1,0 +1,1 @@
+export default function ProfilePage(){ return <main className="px-[6vw] pb-24 pt-36"><h1 className="heavy-title text-6xl">Profile</h1><p className="mt-5 text-zinc-300">Data akun, email verified, phone verified, dan alamat utama.</p></main>; }

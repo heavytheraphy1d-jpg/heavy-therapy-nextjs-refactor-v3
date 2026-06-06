@@ -1,0 +1,1 @@
+export function SizeSelector({sizes}:{sizes:{size:string;stock:number}[]}){ return <div className="flex flex-wrap gap-2">{sizes.map(s=><button key={s.size} className="rounded-full border border-white/15 px-5 py-3 text-sm disabled:opacity-40" disabled={!s.stock}>{s.size} · {s.stock}</button>)}</div>; }

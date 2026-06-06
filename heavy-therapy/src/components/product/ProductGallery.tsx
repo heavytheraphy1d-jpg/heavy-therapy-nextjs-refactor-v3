@@ -1,0 +1,2 @@
+import Image from 'next/image';
+export function ProductGallery({ images, name }:{ images:string[]; name:string }){ return <div className="grid gap-4"><div className="heavy-card overflow-hidden"><Image src={images[0]} alt={name} width={1122} height={1402} className="h-[620px] w-full object-cover" /></div><div className="grid grid-cols-3 gap-3">{images.slice(1).map((image)=><Image key={image} src={image} alt={name} width={260} height={320} className="rounded-2xl object-cover" />)}</div></div>; }

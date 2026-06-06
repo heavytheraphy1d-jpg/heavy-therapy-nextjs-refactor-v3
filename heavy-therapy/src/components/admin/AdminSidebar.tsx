@@ -1,0 +1,2 @@
+import Link from 'next/link';
+export function AdminSidebar(){ const links=['dashboard','products','orders','customers','settings']; return <aside className="heavy-card h-fit p-5"><p className="mb-5 font-bold uppercase tracking-[.2em]">Admin</p><nav className="grid gap-3">{links.map(l=><Link key={l} href={`/admin/${l}`} className="capitalize text-zinc-300 hover:text-white">{l}</Link>)}</nav></aside>; }

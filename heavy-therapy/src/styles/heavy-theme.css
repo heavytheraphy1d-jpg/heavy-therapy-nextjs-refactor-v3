@@ -1,0 +1,8 @@
+.heavy-card { border:1px solid rgba(255,255,255,.16); border-radius:28px; background:linear-gradient(145deg,rgba(255,255,255,.1),rgba(255,255,255,.03)); box-shadow:0 32px 90px rgba(0,0,0,.55); }
+.heavy-eyebrow { text-transform:uppercase; letter-spacing:.34em; color:#a7a7a7; font-size:12px; }
+.heavy-title { font-family:var(--font-display), serif; line-height:.92; letter-spacing:.02em; }
+.heavy-button { display:inline-flex; align-items:center; justify-content:center; gap:.55rem; border-radius:999px; padding:14px 22px; text-transform:uppercase; letter-spacing:.16em; font-size:12px; font-weight:800; transition:.25s ease; }
+.heavy-button:hover { transform:translateY(-3px); }
+.heavy-button-primary { background:#f6f2ea; color:#050505; }
+.heavy-button-ghost { border:1px solid rgba(255,255,255,.16); color:#f6f2ea; }
+.editorial-gradient { background:radial-gradient(circle at 70% 20%,rgba(255,255,255,.16),transparent 28%),linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.38),rgba(0,0,0,.78)); }
